@@ -1,0 +1,7 @@
+# Python packages for export_realesrgan.py, which converts Real-ESRGAN
+# PyTorch weights to ONNX. Stereowright itself is Rust (see Cargo.lock).
+numpy
+torch
+onnx
+onnxscript   # torch's dynamo ONNX exporter
+onnxruntime  # checks the exported model against PyTorch
